@@ -139,9 +139,9 @@ export const NAV: NavItem[] = [
     ],
   },
   {
-    label: "Downloads",
+    label: "Resources",
     children: [
-      { label: "Accreditation & Recognitions", href: "/accreditation-recognitions" },
+      // { label: "Accreditation & Recognitions", href: "/accreditation-recognitions" },
       { label: "Presentations", href: "/presentations" },
       { label: "Annual Reports", href: "/annual-reports" },
       { label: "Newsletters", href: "/newsletters" },
@@ -156,7 +156,7 @@ export const NAV: NavItem[] = [
     ],
   },
   { label: "Blog", href: "/blog" },
-   { label: "Awards & Recognition", href: "/#" },
+   { label: "Awards & Recognition", href: "/awards-and-recognition" },
   { label: "Contact Us", href: "/contact-us" },
 ];
 

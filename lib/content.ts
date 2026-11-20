@@ -314,23 +314,33 @@ export const STORIES: Story[] = [
     ],
   },
   {
-    name: "Pabbati Radha",
-    points: [
-      "Radha is the eldest of five sisters, and her family could not afford to educate all of them.",
-      "Sai Seva Sangh supported her through nursing studies.",
-      "She later secured a government nursing job.",
-      "The organization also supported her four younger sisters.",
-    ],
-  },
+  name: "Pabbati Radha",
+  image: "/images/Pabbati Radha.jpeg",
+  points: [
+    "Radha is the eldest of five sisters and grew up facing financial and social challenges.",
+    "With the support and guidance of Sai Seva Sangh, she was able to pursue her dream of studying nursing.",
+    "Sai Seva Sangh provided her with free education, care, and a nurturing environment, enabling her to focus on her studies.",
+    "Through her dedication and perseverance, Radha successfully completed her nursing education.",
+    "She later secured a government nursing job, achieving financial stability and professional recognition.",
+    "Sai Seva Sangh also extended holistic support to all four of her younger sisters, ensuring their education and well-being.",
+    "Today, Radha is a self-reliant and confident woman, managing her career alongside family responsibilities after marriage.",
+    "Her journey stands as a powerful success story, reflecting the long-term impact of Sai Seva Sangh in empowering girls and transforming families.",
+  ],
+},
   {
-    name: "Navaneetha",
-    points: [
-      "After Navaneetha’s father passed away, her mother, a daily wage labourer, could not afford her education.",
-      "Sai Seva Sangh enrolled her in 1st standard.",
-      "She completed her B.A. degree.",
-      "Today she is an intern at the school.",
-    ],
-  },
+  name: "Navaneetha",
+  image: "/images/Navaneetha.png",
+  points: [
+    "Navaneetha's father passed away when she was a young child.",
+    "Her mother supports the family by working as a daily wage labourer.",
+    "Navaneetha is one of four children in the family.",
+    "Due to financial constraints, her mother could not afford her education.",
+    "Her mother enrolled her in Sai Seva Sangh when she was in the 1st standard.",
+    "Despite the challenges, Navaneetha successfully completed her B.A. degree.",
+    "She now serves as an intern at the school, sharing her knowledge and experiences with younger students.",
+    "In 2024, she was set to pursue postgraduate studies, continuing her educational journey."
+  ],
+},
 ];
 
 export const YOUTUBE_VIDEOS = [
