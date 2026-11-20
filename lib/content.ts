@@ -204,6 +204,9 @@ export const POWER_OF_10 = {
 
 export const NEWSLETTER_VIDEO = { id: "wdWB7eWbcBg", title: "Sai Seva Sangh | December 2025 Newsletter" };
 
+/** Interactive (flipbook) version of the newsletter, embedded on the home page. */
+export const NEWSLETTER_FLIPBOOK_URL = "https://heyzine.com/flip-book/505fd890fc.html";
+
 export const FEATURE_VIDEOS = [
   { id: "HrIWsviWkuk", title: "From Sai Seva Sangh to Dance Stardom: The Inspiring Journey" },
   { id: "Ek-LaZxWKOE", title: "Hon. Governor Shri Jishnu Dev Varma Visits Sai Seva Sangh" },

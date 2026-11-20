@@ -89,11 +89,12 @@
 
 
 import { ArrowRight, Download } from "lucide-react";
+import FourS from "@/components/FourS";
 
 export const SCHOOL_SITE = "https://saiwebsite-zeta.vercel.app/project/";
 export const SCHOOL_VIDEO = "https://www.youtube.com/watch?v=WC6f1zsGX00&t=1s";
 /** Put the file in /public, e.g. public/4s-school-presentation.pdf */
-export const SCHOOL_PRESENTATION = "#";
+export const SCHOOL_PRESENTATION = "/docs/4s school of excellence by SSS.pdf";
 
 /** YouTube Short: https://www.youtube.com/shorts/oXq3n5CC7Io */
 const SHORT_ID = "oXq3n5CC7Io";
@@ -150,7 +151,7 @@ export default function SchoolSpotlight() {
       <div className="container">
         <div className="spot__head">
           <h2 id="spot-title" className="section-title serif">
-            New Initiative – 4S School of Excellence
+            New Initiative – <FourS /> School of Excellence
           </h2>
           <p className="spot__sub">
             To create dedicated spaces for practical training and professional development

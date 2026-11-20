@@ -6,6 +6,7 @@ import CtaBanner from "@/components/CtaBanner";
 import PageBanner from "@/components/PageBanner";
 import { POST_STYLE, POSTS } from "@/lib/content-extra";
 import { rv } from "@/lib/reveal";
+import { withFourS } from "@/components/FourS";
 
 type Params = { slug: string };
 
@@ -37,7 +38,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
         crumb={post.title}
         image="/images/story.jpg"
         alt="Sai Seva Sangh students and staff posing together in traditional dress"
-        title={post.title}
+        title={withFourS(post.title)}
         lead={post.excerpt}
       >
         <p className="post-meta">
@@ -79,7 +80,7 @@ export default async function PostPage({ params }: { params: Promise<Params> }) 
                   <div className="post__body">
                     <span className={`chip chip--${s.tone}`}>{p.category}</span>
                     <h3 className="serif">
-                      <Link href={`/news/${p.slug}`}>{p.title}</Link>
+                      <Link href={`/news/${p.slug}`}>{withFourS(p.title)}</Link>
                     </h3>
                     <Link href={`/news/${p.slug}`} className="program__more">
                       Read more <ArrowRight size={13} aria-hidden="true" />

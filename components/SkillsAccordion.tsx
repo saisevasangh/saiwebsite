@@ -120,6 +120,7 @@ import type { CSSProperties } from "react";
 import Image from "next/image";
 import { ArrowRight, Briefcase, ChevronDown, Clock, Handshake, Lightbulb, Wallet, X } from "lucide-react";
 import { COURSES } from "@/lib/project";
+import FourS from "@/components/FourS";
 
 /**
  * Expandable skills: click a skill to open it (desktop: the others collapse into
@@ -220,7 +221,7 @@ export default function SkillsAccordion() {
                       <section className="skill__box skill__box--fee">
                         <h4><Wallet size={16} aria-hidden="true" /> Course fee</h4>
                         <p className="skill__fee-market">In market: ₹{c.marketFee}</p>
-                        <p className="skill__fee-zero">4S offers it at <strong>Zero Fee</strong></p>
+                        <p className="skill__fee-zero"><FourS /> offers it at <strong>Zero Fee</strong></p>
                       </section>
                     )}
                     {c.careers && (

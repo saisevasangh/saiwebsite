@@ -429,7 +429,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, BookOpen, CalendarDays, FileText, GraduationCap, Heart, HeartHandshake, HomeIcon, Users } from "lucide-react";
+import { ArrowRight, BookOpen, CalendarDays, GraduationCap, Heart, HeartHandshake, HomeIcon, Users } from "lucide-react";
 import { AboutOrganisation, MissionVision, OurImpact } from "@/components/about";
 import CountUp from "@/components/CountUp";
 import LiteYouTube from "@/components/LiteYouTube";
@@ -442,6 +442,7 @@ import {
   HERO_SLIDES,
   HOME_INTRO,
   HOME_STATS,
+  NEWSLETTER_FLIPBOOK_URL,
   NEWSLETTER_VIDEO,
   ORG_NAME,
   PARTNERS,
@@ -455,6 +456,8 @@ import { rv } from "@/lib/reveal";
 import SchoolSpotlight from "@/components/Schoolspotlight";
 import OurPrograms from "@/components/OurPrograms";
 import BuildingCta from "@/components/Buildingcta";
+import { withFourS } from "@/components/FourS";
+import NewsletterEmbed from "@/components/NewsletterEmbed";
 
 export const metadata: Metadata = {
   title: { absolute: `${ORG_NAME} — 35 Years of Humble Service | ${TAGLINE}` },
@@ -619,12 +622,9 @@ export default function HomePage() {
           </h2>
           <div className="news__grid">
             <article className="news-card" {...rv("up", 1)}>
-              <FileText size={44} strokeWidth={1.4} aria-hidden="true" />
               <h3>Newsletters</h3>
               <p>Read our latest newsletter and catch up on everything happening at Sai Seva Sangh.</p>
-              <Link href="/newsletters" className="btn btn--gold">
-                Know more <ArrowRight size={16} aria-hidden="true" />
-              </Link>
+              <NewsletterEmbed src={NEWSLETTER_FLIPBOOK_URL} title="Sai Seva Sangh interactive newsletter" />
             </article>
             <div {...rv("up", 2)}>
               <LiteYouTube id={NEWSLETTER_VIDEO.id} title={NEWSLETTER_VIDEO.title} />
@@ -712,7 +712,7 @@ export default function HomePage() {
                 </div>
                 <div className="blog__body">
                   <h3>
-                    <Link href={b.href}>{b.title}</Link>
+                    <Link href={b.href}>{withFourS(b.title)}</Link>
                   </h3>
                   <p>
                     <CalendarDays size={13} aria-hidden="true" /> <time>{`${b.month} ${b.day}, ${b.year}`}</time> · Sai Seva Sangh

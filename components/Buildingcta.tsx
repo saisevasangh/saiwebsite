@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Building2, Heart } from "lucide-react";
+import FourS from "@/components/FourS";
 
 /** Change this to your payment / donation page (or an external payment link). */
 const PAYMENT_HREF = "https://rzp.io/rzp/4sschoolofexcellence";
@@ -29,7 +30,7 @@ export default function BuildingCta() {
       <Image src="/images/building.jpg" alt="" fill sizes="100vw" className="bcta__bg" />
       <div className="bcta__inner">
         <span className="bcta__badge">
-          <Building2 size={16} aria-hidden="true" /> 4S School of Excellence
+          <Building2 size={16} aria-hidden="true" /> <FourS /> School of Excellence
         </span>
         <h2 id="bcta-title" className="bcta__title serif">
           Be a part of <em>building construction</em>

@@ -171,9 +171,10 @@ import { CheckList, SectionHead } from "@/components/ui";
 import { BANK, COMMON_PROGRAM, DETAILS, DONATE_URL, FACTS, FLOORS, TOTALS } from "@/lib/project";
 import { rv } from "@/lib/reveal";
 import SftContribute from "@/components/SftContribute";
+import { withFourS } from "@/components/FourS";
 
 /** Put your presentation in /public/docs (a PDF opens right in the browser). */
-const PPT_URL = "/docs/4S-School-of-Excellence.pdf";
+const PPT_URL = "/docs/5. 4S_School_of_Excellence - Copy.pptx";
 const VIDEO_ID = "WC6f1zsGX00";
 /** Autoplay needs mute=1 (browser rule). loop needs playlist=<same id>. */
 const VIDEO_SRC = `https://www.youtube.com/embed/${VIDEO_ID}?autoplay=1&mute=1&loop=1&playlist=${VIDEO_ID}&playsinline=1&rel=0`;
@@ -300,7 +301,7 @@ export default function ProjectPage() {
                 <li key={k}>
                   <Check size={16} aria-hidden="true" />
                   <span>{k}</span>
-                  <b>{v}</b>
+                  <b>{withFourS(v)}</b>
                 </li>
               ))}
             </ul>

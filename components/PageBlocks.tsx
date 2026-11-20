@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Block } from "@/lib/pages/types";
 import LiteYouTube from "./LiteYouTube";
+import { withFourS } from "@/components/FourS";
 
 /* eslint-disable @next/next/no-img-element */
 export default function PageBlocks({ blocks }: { blocks: Block[] }) {
@@ -9,19 +10,19 @@ export default function PageBlocks({ blocks }: { blocks: Block[] }) {
       {blocks.map((b, i) => {
         switch (b.type) {
           case "p":
-            return <p key={i}>{b.text}</p>;
+            return <p key={i}>{withFourS(b.text)}</p>;
           case "h":
-            return <h2 key={i}>{b.text}</h2>;
+            return <h2 key={i}>{withFourS(b.text)}</h2>;
           case "list":
             return (
               <ul key={i}>
                 {b.items.map((t, j) => (
-                  <li key={j}>{t}</li>
+                  <li key={j}>{withFourS(t)}</li>
                 ))}
               </ul>
             );
           case "quote":
-            return <blockquote key={i}>{b.text}</blockquote>;
+            return <blockquote key={i}>{withFourS(b.text)}</blockquote>;
           case "img":
             return <img key={i} className="prose__img" src={b.src} alt={b.alt ?? ""} loading="lazy" />;
           case "gallery":
@@ -42,10 +43,10 @@ export default function PageBlocks({ blocks }: { blocks: Block[] }) {
             return (
               <p key={i}>
                 {b.href.startsWith("/") ? (
-                  <Link href={b.href}>{b.label}</Link>
+                  <Link href={b.href}>{withFourS(b.label)}</Link>
                 ) : (
                   <a href={b.href} target="_blank" rel="noopener noreferrer">
-                    {b.label}
+                    {withFourS(b.label)}
                   </a>
                 )}
               </p>
@@ -57,7 +58,7 @@ export default function PageBlocks({ blocks }: { blocks: Block[] }) {
                   <tbody>
                     {b.rows.map((r, j) => (
                       <tr key={j}>
-                        {r.map((c, k) => (j === 0 ? <th key={k}>{c}</th> : <td key={k}>{c}</td>))}
+                        {r.map((c, k) => (j === 0 ? <th key={k}>{withFourS(c)}</th> : <td key={k}>{withFourS(c)}</td>))}
                       </tr>
                     ))}
                   </tbody>

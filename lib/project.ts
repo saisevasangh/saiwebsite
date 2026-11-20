@@ -19,7 +19,7 @@ export const FACTS = [
   { label: "Annual impact", value: "600 girls" },
   { label: "Corporate exposure", value: "1 Year" },
   { label: "Cost to students", value: "Free" },
-  { label: "Completion", value: "Dec 2027" },
+  // { label: "Completion", value: "Dec 2027" },
 ] as const;
 
 export const DETAILS = [

@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowUpRight, ChevronRight, FileText } from "lucide-react";
 import { flattenNav } from "@/lib/nav";
 import { PAGES } from "@/lib/pages";
 import PageBlocks from "@/components/PageBlocks";
+import { withFourS } from "@/components/FourS";
 
 /**
  * Placeholder for every menu page that isn't designed yet (see lib/nav.ts).
@@ -49,8 +50,8 @@ export default async function NavPage({ params }: { params: Promise<{ slug: stri
               </span>
             ))}
           </nav>
-          <h1 className="h2 serif page-article__title">{content.title}</h1>
-          {content.lead && <p className="page-article__lead">{content.lead}</p>}
+          <h1 className="h2 serif page-article__title">{withFourS(content.title)}</h1>
+          {content.lead && <p className="page-article__lead">{withFourS(content.lead)}</p>}
           {content.hero && (
             // eslint-disable-next-line @next/next/no-img-element
             <img className="page-article__hero" src={content.hero} alt="" />

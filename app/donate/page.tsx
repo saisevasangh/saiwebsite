@@ -5,6 +5,7 @@ import { ArrowRight, Check, Heart, ShieldCheck } from "lucide-react";
 import PageHero from "@/components/PageHero";
 import { EMAIL, PHONE, PHONE_HREF } from "@/lib/content";
 import { DONATE_URL } from "@/lib/project";
+import { withFourS } from "@/components/FourS";
 
 export const metadata: Metadata = {
   title: "Donate",
@@ -13,8 +14,9 @@ export const metadata: Metadata = {
 };
 
 /** Online payment page for general giving. Change if you use another link. */
-const GENERAL_DONATE_URL = "https://pages.razorpay.com/saisevasangh";
-const SKILL_DONATE_URL = "https://rzp.io/rzp/4sschoolofexcellence";
+const GENERAL_DONATE_URL = "https://pages.razorpay.com/saisevasangh-education";
+const SKILL_DONATE_URL = "https://pages.razorpay.com/4sschoolofexcellence";
+const HEALTH_DONATE_URL = "https://pages.razorpay.com/saisevasangh-nutrition"
 
 const CAUSES = [
   {
@@ -22,7 +24,7 @@ const CAUSES = [
     title: "Education",
     text: "Free, value-based schooling that gives every girl the confidence and the qualifications to build her own future.",
     points: ["Sponsor a girl child’s education", "Educational material and uniforms", "Teachers’ salaries"],
-    image: "/images/building.jpg",
+    image: "/images/2.jpeg",
     alt: "Girls studying in a classroom",
     donate: GENERAL_DONATE_URL,
     more: "/school-for-underprivileged",
@@ -33,9 +35,9 @@ const CAUSES = [
     title: "Health & Nutrition",
     text: "Nutritious daily meals and regular healthcare so that no child has to learn on an empty stomach.",
     points: ["Sponsor meals", "Healthcare and medical check-ups", "Power of 10 Club — ₹10 a day or ₹300 a month"],
-    image: "/images/why.jpg",
+    image: "/images/Health.jpeg",
     alt: "Girls sharing a nutritious meal",
-    donate: GENERAL_DONATE_URL,
+    donate: HEALTH_DONATE_URL,
     more: "/nutrition",
     cta: "Donate for Health & Nutrition",
   },
@@ -44,7 +46,7 @@ const CAUSES = [
     title: "4S School of Excellence",
     text: "A building that will build 600 futures every year — a free, skill-based school for orphan and underprivileged girls.",
     points: ["Contribute to the building construction", "Start Early. Skill Early. Earn Early.", "Completion planned for December 2027"],
-    image: "/images/4s/building.jpg",
+    image: "/images/Skillsdevelopment.jpeg",
     alt: "Render of the 4S School of Excellence building",
     donate: SKILL_DONATE_URL,
     more: "/project",
@@ -106,18 +108,18 @@ export default function DonatePage() {
                 </div>
                 <div className="dn__body">
                   <p className="dn__num">0{i + 1}</p>
-                  <h2 className="dn__title serif h2">{c.title}</h2>
-                  <p className="dn__text">{c.text}</p>
+                  <h2 className="dn__title serif h2">{withFourS(c.title)}</h2>
+                  <p className="dn__text">{withFourS(c.text)}</p>
                   <ul className="dn__points">
                     {c.points.map((p) => (
                       <li key={p}>
-                        <Check size={16} aria-hidden="true" /> {p}
+                        <Check size={16} aria-hidden="true" /> {withFourS(p)}
                       </li>
                     ))}
                   </ul>
                   <div className="dn__btns">
                     <a className="btn btn--maroon" href={c.donate} target="_blank" rel="noopener noreferrer">
-                      <Heart size={15} fill="currentColor" aria-hidden="true" /> {c.cta}
+                      <Heart size={15} fill="currentColor" aria-hidden="true" /> {withFourS(c.cta)}
                     </a>
                     <Link href={c.more} className="dn__more">
                       Learn more <ArrowRight size={14} aria-hidden="true" />

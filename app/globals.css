@@ -3489,3 +3489,37 @@ html[data-scrolled] .site-header {
 .org__download svg {
   flex-shrink: 0;
 }
+
+/* ---------- 4S brand mark: high-contrast serif in the surrounding text colour; "4" and "S" at equal size, as in the logo ----------
+   !important is deliberate: it stops generic rules such as ".pdetails span { color; font-size }" from restyling the mark. */
+.fours {
+  display: inline-block !important;
+  font-family: var(--font-serif) !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  font-size: 1em !important;
+  color: inherit !important;
+  white-space: nowrap;
+  text-transform: none !important;
+  line-height: 1 !important;
+  letter-spacing: 0 !important;
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+  margin-inline: 0.02em;
+}
+.fours .fours__4 {
+  font-size: 1em !important;
+  color: inherit !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+  line-height: 1 !important;
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+}
+.fours .fours__s {
+  font-size: 1em !important;
+  color: inherit !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  line-height: 1 !important;
+}
