@@ -286,7 +286,9 @@ export default function ProjectPage() {
 
       <section className="section page-section page-section--tint">
         <div className="container">
-          <SectionHead kicker="The Project at a Glance" title="Six levels, 23,521 SFT" lead="Cellar + Stilt Floor + Four Upper Floors." />
+          <div className="pglance-head">
+            <SectionHead kicker="The Project at a Glance" title={<mark>Six levels, 23,521 SFT</mark>} lead="Cellar + Stilt Floor + Four Upper Floors." />
+          </div>
           <div className="pglance">
             <div className="pstack" {...rv("left")}>
               {FLOORS.map((f) => (
