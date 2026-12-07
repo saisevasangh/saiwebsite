@@ -288,7 +288,7 @@ export const GET_INVOLVED_CARDS = [
   {
     title: "Raise a Collaboration",
     text: "Invest in girl child education",
-    image: "/images/collaborate.jpg",
+    image: "/images/collaborate.jpeg",
     alt: "Ways of collaboration: sponsorship for each unit, educational material, sponsor a girl child, teachers' salaries, meals, Power of 10 Club, capital expenditure",
     href: "/raise-a-collaboration",
     icon: "hand",
