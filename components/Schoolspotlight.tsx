@@ -91,7 +91,7 @@
 import { ArrowRight, Download } from "lucide-react";
 import FourS from "@/components/FourS";
 
-export const SCHOOL_SITE = "https://saiwebsite-zeta.vercel.app/project/";
+export const SCHOOL_SITE = "https://saisevasangh.org/project/";
 export const SCHOOL_VIDEO = "https://www.youtube.com/watch?v=WC6f1zsGX00&t=1s";
 /** Put the file in /public, e.g. public/4s-school-presentation.pdf */
 export const SCHOOL_PRESENTATION = "/docs/4s school of excellence by SSS.pdf";
